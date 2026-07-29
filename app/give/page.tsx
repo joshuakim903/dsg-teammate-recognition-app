@@ -144,7 +144,7 @@ export default function GiveKudosPage() {
             </svg>
             Back
           </Link>
-          <h1 className="text-2xl font-bold">Give Kudos</h1>
+          <h1 className="text-2xl font-bold">Appear as changed</h1>
           <p className="text-white/80 mt-1">Recognize a teammate for their great work</p>
         </div>
       </header>
