@@ -1,7 +1,9 @@
 name: Test Changed Files
 
 on:
-  pull_request:
+  push:
+    branches:
+      - testing-tj-actions
 
 jobs:
   test-changed-files:
