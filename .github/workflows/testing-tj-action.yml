@@ -1,7 +1,9 @@
 name: Test Changed Files
 
 on:
-  pull_request:
+  push:
+    branches:
+      - testing-tj-actions
 
 jobs:
   test-changed-files:
@@ -14,6 +16,9 @@ jobs:
       - name: Find changed JSON files
         id: changed-files
         uses: tj-actions/changed-files@v47
+        with:
+          files: |
+            app/**/*.tsx
 
       - name: List all changed files
         env:
