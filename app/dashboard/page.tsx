@@ -169,7 +169,7 @@ export default function DashboardPage() {
                       </div>
                       <div className="text-right">
                         <p className="font-bold text-red-600">{stat.kudosReceived}</p>
-                        <p className="text-xs text-gray-400">Appear as changed</p>
+                        <p className="text-xs text-gray-400">Appear as changed!</p>
                       </div>
                     </div>
                   ))

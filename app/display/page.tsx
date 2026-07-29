@@ -82,7 +82,7 @@ export default function DisplayPage() {
               <span className="text-3xl font-black text-red-600">DSG</span>
             </div>
             <div>
-              <h1 className="text-3xl font-bold">Appear as changed</h1>
+              <h1 className="text-3xl font-bold">Appear as changed!</h1>
               <p className="text-white/80">Celebrating our team's wins</p>
             </div>
           </div>
