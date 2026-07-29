@@ -107,7 +107,7 @@ export default function DisplayPage() {
             <div className="text-8xl mb-6">🏆</div>
             <h2 className="text-4xl font-bold mb-4">Be the First Today!</h2>
             <p className="text-xl text-gray-400 max-w-md mx-auto">
-              Scan the QR code above to recognize a teammate and get the kudos flowing!
+              This is a changed file!
             </p>
           </div>
         ) : currentKudos ? (

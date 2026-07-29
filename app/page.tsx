@@ -14,7 +14,7 @@ export default function Home() {
             Kudos Board
           </h1>
           <p className="text-xl text-white/80 max-w-2xl mx-auto">
-            Celebrate your teammates. Recognize great work. Build a winning culture.
+            This is a changed file.
           </p>
         </div>
       </header>
